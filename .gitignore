@@ -1,0 +1,12 @@
+# General
+*.swp
+
+# chiselWare
+project/*
+**/target/
+
+# Visual Studio
+.vscode
+.metals
+.blootatus
+.bsp

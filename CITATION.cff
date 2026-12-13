@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: chiselWare
+abstract: >
+  chiselWare is a certified open-source ecosystem for professional-grade
+  semiconductor IP core development using the Chisel hardware description
+  language. It provides a methodology, toolchain, and certification framework
+  for creating reusable, high-quality Chisel IP cores including support for
+  formal verification via SymbiYosys and Z3.
+authors:
+  - family-names: Savage
+    given-names: Warren
+    affiliation: Rocksavage Technology, Inc.
+    email: warren.savage@rocksavage.tech
+type: software
+license: Apache-2.0
+repository-code: https://github.com/chiselWare/tools
+url: https://chiselware.org
+version: 0.11.0
+date-released: 2026-12-08
+keywords:
+  - chisel
+  - semiconductor IP
+  - hardware description language
+  - IP reuse
+  - open source EDA
+  - formal verification
+  - ASIC
+  - FPGA
+  - certified IP
+preferred-citation:
+  type: software
+  title:
+    "chiselWare: A Certified Open-Source Ecosystem for Chisel-based
+    Semiconductor IP"
+  authors:
+    - family-names: Savage
+      given-names: Warren
+      affiliation: Rocksavage Technology, Inc.
+  url: https://chiselware.org
+  year: 2026
+  version: 0.11.0
